@@ -1,179 +1,179 @@
 sport,team,rating,games,last_game,as_of
-cfb,Notre Dame Fighting Irish,22.28,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Georgia Bulldogs,20.63,7,2026-12-05 21:00:00+00:00,2026-12-06
-cfb,Alabama Crimson Tide,16.51,6,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,Miami Hurricanes,16.14,8,2026-12-05 17:00:00+00:00,2026-12-06
-cfb,Texas Longhorns,14.52,8,2026-12-05 21:00:00+00:00,2026-12-06
-cfb,Ole Miss Rebels,14.5,7,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,LSU Tigers,14.45,6,2026-11-28 17:45:00+00:00,2026-12-06
-cfb,Wake Forest Demon Deacons,13.58,7,2026-12-05 17:00:00+00:00,2026-12-06
-cfb,Liberty Flames,13.25,7,2026-12-04 23:00:00+00:00,2026-12-06
-cfb,Indiana Hoosiers,12.13,7,2026-12-06 01:00:00+00:00,2026-12-06
-cfb,Boise State Broncos,11.58,7,2026-12-05 01:00:00+00:00,2026-12-06
-cfb,Ohio State Buckeyes,10.91,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Louisville Cardinals,10.59,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,New Mexico Lobos,10.09,8,2026-12-05 02:00:00+00:00,2026-12-06
-cfb,James Madison Dukes,9.98,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Toledo Rockets,9.39,7,2026-12-05 17:00:00+00:00,2026-12-06
-cfb,Tennessee Volunteers,9.31,6,2026-11-29 00:00:00+00:00,2026-12-06
-cfb,Utah Utes,9.04,8,2026-12-05 01:00:00+00:00,2026-12-06
-cfb,Oklahoma Sooners,8.49,7,2026-11-28 21:15:00+00:00,2026-12-06
-cfb,Florida Gators,8.11,6,2026-11-27 20:30:00+00:00,2026-12-06
-cfb,Western Michigan Broncos,8.01,6,2026-11-25 00:00:00+00:00,2026-12-06
-cfb,Texas Tech Red Raiders,7.96,8,2026-12-05 01:00:00+00:00,2026-12-06
-cfb,Memphis Tigers,7.77,6,2026-11-27 20:30:00+00:00,2026-12-06
-cfb,Oregon Ducks,7.74,7,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,Missouri Tigers,7.73,6,2026-11-28 21:15:00+00:00,2026-12-06
-cfb,Auburn Tigers,7.47,7,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,BYU Cougars,7.46,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,South Carolina Gamecocks,7.16,6,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,SMU Mustangs,6.96,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,USC Trojans,6.75,5,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Louisiana Tech Bulldogs,6.53,8,2026-12-05 00:00:00+00:00,2026-12-06
-cfb,Iowa Hawkeyes,6.28,6,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,North Dakota State Bison,6.13,7,2026-12-05 02:00:00+00:00,2026-12-06
-cfb,Georgia Southern Eagles,5.73,7,2026-12-05 00:00:00+00:00,2026-12-06
-cfb,Kentucky Wildcats,5.51,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Texas State Bobcats,5.29,7,2026-11-29 02:30:00+00:00,2026-12-06
-cfb,Texas A&M Aggies,5.08,6,2026-11-28 00:30:00+00:00,2026-12-06
-cfb,Ohio Bobcats,4.64,6,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,Arizona Wildcats,4.5,6,2026-11-29 02:00:00+00:00,2026-12-06
-cfb,North Texas Mean Green,4.2,7,2026-12-06 01:00:00+00:00,2026-12-06
-cfb,UCLA Bruins,3.94,8,2026-12-06 01:00:00+00:00,2026-12-06
-cfb,Duke Blue Devils,3.92,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,UTSA Roadrunners,3.81,7,2026-12-06 01:00:00+00:00,2026-12-06
-cfb,Jacksonville State Gamecocks,3.77,7,2026-12-04 23:00:00+00:00,2026-12-06
-cfb,Oregon State Beavers,3.77,6,2026-11-29 03:00:00+00:00,2026-12-06
-cfb,Penn State Nittany Lions,3.75,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Nebraska Cornhuskers,3.73,6,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,Louisiana Ragin Cajuns,3.71,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Oklahoma State Cowboys,3.6,7,2026-11-28 23:15:00+00:00,2026-12-06
-cfb,North Carolina Tar Heels,3.55,7,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Tulsa Golden Hurricane,3.45,6,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,Miami (OH) RedHawks,3.34,6,2026-11-25 00:00:00+00:00,2026-12-06
-cfb,Houston Cougars,3.28,6,2026-11-29 02:30:00+00:00,2026-12-06
-cfb,Air Force Falcons,3.18,7,2026-11-27 21:30:00+00:00,2026-12-06
-cfb,Wisconsin Badgers,2.97,7,2026-11-28 00:30:00+00:00,2026-12-06
-cfb,Army Black Knights,2.93,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,UConn Huskies,2.73,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,South Florida Bulls,2.43,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Virginia Cavaliers,2.09,6,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,Virginia Tech Hokies,2.08,6,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,Michigan Wolverines,2.05,7,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Delaware Blue Hens,1.97,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Baylor Bears,1.72,7,2026-11-29 02:30:00+00:00,2026-12-06
-cfb,Fresno State Bulldogs,1.72,6,2026-11-29 03:00:00+00:00,2026-12-06
-cfb,Florida State Seminoles,1.69,6,2026-11-27 20:30:00+00:00,2026-12-06
-cfb,Pittsburgh Panthers,1.44,6,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,Mississippi State Bulldogs,1.25,7,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,Clemson Tigers,1.02,7,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,Florida International Panthers,0.95,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Appalachian State Mountaineers,0.8,7,2026-11-27 20:00:00+00:00,2026-12-06
-cfb,Kennesaw State Owls,0.8,7,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,UNLV Rebels,0.46,6,2026-11-29 02:00:00+00:00,2026-12-06
-cfb,Northwestern Wildcats,0.31,7,2026-11-28 17:30:00+00:00,2026-12-06
-cfb,Buffalo Bulls,0.26,7,2026-12-05 17:00:00+00:00,2026-12-06
-cfb,Navy Midshipmen,0.11,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Central Michigan Chippewas,0.09,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,South Alabama Jaguars,0.02,6,2026-11-27 20:00:00+00:00,2026-12-06
-cfb,TCU Horned Frogs,-0.19,7,2026-11-27 01:00:00+00:00,2026-12-06
-cfb,East Carolina Pirates,-0.76,7,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Florida Atlantic Owls,-1.1,7,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Georgia State Panthers,-1.34,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Marshall Thundering Herd,-1.48,6,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Washington Huskies,-1.51,6,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,NC State Wolfpack,-2.14,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Utah State Aggies,-2.15,6,2026-11-29 02:30:00+00:00,2026-12-06
-cfb,Arkansas State Red Wolves,-2.19,6,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,Vanderbilt Commodores,-2.21,6,2026-11-29 00:00:00+00:00,2026-12-06
-cfb,Kansas Jayhawks,-2.22,7,2026-11-28 23:15:00+00:00,2026-12-06
-cfb,UAB Blazers,-2.24,6,2026-11-28 21:00:00+00:00,2026-12-06
-cfb,Eastern Michigan Eagles,-2.3,5,2026-11-25 00:00:00+00:00,2026-12-06
-cfb,Syracuse Orange,-2.34,7,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Arkansas Razorbacks,-2.51,6,2026-11-28 17:45:00+00:00,2026-12-06
-cfb,Western Kentucky Hilltoppers,-2.53,6,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Illinois Fighting Illini,-2.65,6,2026-11-28 17:30:00+00:00,2026-12-06
-cfb,Bowling Green Falcons,-2.74,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Middle Tennessee Blue Raiders,-2.83,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Troy Trojans,-2.84,7,2026-11-28 20:00:00+00:00,2026-12-06
-cfb,Tulane Green Wave,-2.92,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Coastal Carolina Chanticleers,-2.93,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,New Mexico State Aggies,-2.97,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Wyoming Cowboys,-3.06,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Iowa State Cyclones,-3.43,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Nevada Wolf Pack,-3.67,7,2026-11-29 02:00:00+00:00,2026-12-06
-cfb,Temple Owls,-3.77,6,2026-11-27 20:30:00+00:00,2026-12-06
-cfb,Minnesota Golden Gophers,-3.89,6,2026-11-28 00:30:00+00:00,2026-12-06
-cfb,Arizona State Sun Devils,-3.96,7,2026-11-29 02:00:00+00:00,2026-12-06
-cfb,UCF Knights,-4.18,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,UMass Minutemen,-4.21,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Missouri State Bears,-4.26,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Ball State Cardinals,-4.41,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Cincinnati Bearcats,-4.44,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Stanford Cardinal,-4.46,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Hawaii Rainbow Warriors,-4.6,6,2026-11-29 04:00:00+00:00,2026-12-06
-cfb,Rice Owls,-4.62,6,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Washington State Cougars,-4.9,6,2026-11-28 23:30:00+00:00,2026-12-06
-cfb,Old Dominion Monarchs,-5.02,6,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Colorado Buffaloes,-5.16,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,San Diego State Aztecs,-5.2,7,2026-12-05 01:00:00+00:00,2026-12-06
-cfb,Purdue Boilermakers,-5.6,6,2026-11-29 00:00:00+00:00,2026-12-06
-cfb,Boston College Eagles,-5.69,7,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Kansas State Wildcats,-5.92,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,San Jose State Spartans,-6.09,7,2026-11-27 20:30:00+00:00,2026-12-06
-cfb,Kent State Golden Flashes,-6.29,6,2026-11-25 00:00:00+00:00,2026-12-06
-cfb,West Virginia Mountaineers,-6.66,6,2026-11-28 02:00:00+00:00,2026-12-06
-cfb,Akron Zips,-7.09,6,2026-11-27 17:00:00+00:00,2026-12-06
-cfb,Southern Mississippi Golden Eagles,-7.27,7,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,California Golden Bears,-7.7,6,2026-11-29 00:30:00+00:00,2026-12-06
-cfb,Maryland Terrapins,-7.72,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Georgia Tech Yellow Jackets,-7.78,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Sam Houston State Bearkats,-8.15,7,2026-11-28 19:00:00+00:00,2026-12-06
-cfb,Michigan State Spartans,-8.5,6,2026-11-28 21:15:00+00:00,2026-12-06
-cfb,Colorado State Rams,-10.1,7,2026-11-28 23:00:00+00:00,2026-12-06
-cfb,UL Monroe Warhawks,-10.37,7,2026-11-28 18:00:00+00:00,2026-12-06
-cfb,Northern Illinois Huskies,-12.69,7,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Rutgers Scarlet Knights,-13.64,7,2026-11-28 21:15:00+00:00,2026-12-06
-cfb,UTEP Miners,-13.69,6,2026-11-28 20:30:00+00:00,2026-12-06
-cfb,Sacramento State Hornets,-14.26,6,2026-11-29 04:00:00+00:00,2026-12-06
-cfb,Charlotte 49ers,-14.32,6,2026-11-28 17:00:00+00:00,2026-12-06
-cfb,Elon Phoenix,-17.6,1,2026-10-17 23:30:00+00:00,2026-12-06
-cfb,Tennessee Tech Golden Eagles,-17.67,1,2026-11-21 18:00:00+00:00,2026-12-06
-cfb,Citadel Bulldogs,-18.44,1,2026-10-17 17:00:00+00:00,2026-12-06
-cfb,Merrimack Warriors,-18.65,1,2026-11-07 20:30:00+00:00,2026-12-06
-cfb,Charleston Southern Buccaneers,-19.44,1,2026-10-17 16:00:00+00:00,2026-12-06
-cfb,Chattanooga Mocs,-20.33,1,2026-11-21 19:00:00+00:00,2026-12-06
-cfb,Wofford Terriers,-22.41,1,2026-11-21 17:00:00+00:00,2026-12-06
-cfb,Samford Bulldogs,-26.63,1,2026-11-21 20:30:00+00:00,2026-12-06
-nfl,Jacksonville Jaguars,5.17,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Chicago Bears,5.06,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Kansas City Chiefs,4.85,8,2026-12-04 01:15:00+00:00,2026-12-06
-nfl,Seattle Seahawks,4.8,7,2026-11-29 21:25:00+00:00,2026-12-06
-nfl,Cincinnati Bengals,4.78,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Buffalo Bills,4.66,7,2026-11-27 01:20:00+00:00,2026-12-06
-nfl,Houston Texans,4.23,6,2026-11-29 18:00:00+00:00,2026-12-06
-nfl,San Francisco 49ers,3.99,8,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Denver Broncos,3.89,8,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Los Angeles Rams,3.15,8,2026-12-04 01:15:00+00:00,2026-12-06
-nfl,Detroit Lions,2.9,8,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,New England Patriots,2.09,6,2026-11-29 21:05:00+00:00,2026-12-06
-nfl,Green Bay Packers,2.08,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Minnesota Vikings,1.49,6,2026-11-29 18:00:00+00:00,2026-12-06
-nfl,Pittsburgh Steelers,0.52,6,2026-11-27 20:05:00+00:00,2026-12-06
-nfl,Dallas Cowboys,0.43,7,2026-11-26 21:30:00+00:00,2026-12-06
-nfl,Tampa Bay Buccaneers,0.25,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Carolina Panthers,-0.69,7,2026-12-01 01:15:00+00:00,2026-12-06
-nfl,Baltimore Ravens,-0.8,8,2026-11-29 18:00:00+00:00,2026-12-06
-nfl,Washington Commanders,-1.42,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Atlanta Falcons,-1.69,8,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,New York Giants,-1.96,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Cleveland Browns,-2.43,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Los Angeles Chargers,-2.65,8,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,New Orleans Saints,-3.14,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,New York Jets,-3.4,7,2026-11-29 18:00:00+00:00,2026-12-06
-nfl,Las Vegas Raiders,-4.11,7,2026-11-30 01:20:00+00:00,2026-12-06
-nfl,Philadelphia Eagles,-5.36,6,2026-11-26 21:30:00+00:00,2026-12-06
-nfl,Indianapolis Colts,-5.52,7,2026-11-29 18:00:00+00:00,2026-12-06
-nfl,Tennessee Titans,-6.54,7,2026-12-06 18:00:00+00:00,2026-12-06
-nfl,Arizona Cardinals,-6.56,8,2026-11-29 21:25:00+00:00,2026-12-06
-nfl,Miami Dolphins,-8.09,7,2026-12-06 18:00:00+00:00,2026-12-06
+cfb,Notre Dame Fighting Irish,22.18,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Georgia Bulldogs,20.51,7,2026-12-05 21:00:00+00:00,2026-12-08
+cfb,Alabama Crimson Tide,16.44,6,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,Miami Hurricanes,16.05,8,2026-12-05 17:00:00+00:00,2026-12-08
+cfb,Ole Miss Rebels,14.43,7,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Texas Longhorns,14.41,8,2026-12-05 21:00:00+00:00,2026-12-08
+cfb,LSU Tigers,14.35,6,2026-11-28 17:45:00+00:00,2026-12-08
+cfb,Wake Forest Demon Deacons,13.52,7,2026-12-05 17:00:00+00:00,2026-12-08
+cfb,Liberty Flames,13.22,7,2026-12-04 23:00:00+00:00,2026-12-08
+cfb,Indiana Hoosiers,12.07,7,2026-12-06 01:00:00+00:00,2026-12-08
+cfb,Boise State Broncos,11.56,7,2026-12-05 01:00:00+00:00,2026-12-08
+cfb,Ohio State Buckeyes,10.85,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Louisville Cardinals,10.51,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,New Mexico Lobos,10.11,8,2026-12-05 02:00:00+00:00,2026-12-08
+cfb,James Madison Dukes,9.96,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Toledo Rockets,9.39,7,2026-12-05 17:00:00+00:00,2026-12-08
+cfb,Tennessee Volunteers,9.21,6,2026-11-29 00:00:00+00:00,2026-12-08
+cfb,Utah Utes,9.01,8,2026-12-05 01:00:00+00:00,2026-12-08
+cfb,Oklahoma Sooners,8.39,7,2026-11-28 21:15:00+00:00,2026-12-08
+cfb,Florida Gators,8.01,6,2026-11-27 20:30:00+00:00,2026-12-08
+cfb,Western Michigan Broncos,8.01,6,2026-11-25 00:00:00+00:00,2026-12-08
+cfb,Texas Tech Red Raiders,7.94,8,2026-12-05 01:00:00+00:00,2026-12-08
+cfb,Memphis Tigers,7.75,6,2026-11-27 20:30:00+00:00,2026-12-08
+cfb,Oregon Ducks,7.7,7,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,Missouri Tigers,7.62,6,2026-11-28 21:15:00+00:00,2026-12-08
+cfb,Auburn Tigers,7.44,7,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,BYU Cougars,7.43,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,South Carolina Gamecocks,7.07,6,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,SMU Mustangs,6.9,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,USC Trojans,6.7,5,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Louisiana Tech Bulldogs,6.53,8,2026-12-05 00:00:00+00:00,2026-12-08
+cfb,Iowa Hawkeyes,6.25,6,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,North Dakota State Bison,6.17,7,2026-12-05 02:00:00+00:00,2026-12-08
+cfb,Georgia Southern Eagles,5.72,7,2026-12-05 00:00:00+00:00,2026-12-08
+cfb,Kentucky Wildcats,5.41,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Texas State Bobcats,5.27,7,2026-11-29 02:30:00+00:00,2026-12-08
+cfb,Texas A&M Aggies,5.01,6,2026-11-28 00:30:00+00:00,2026-12-08
+cfb,Ohio Bobcats,4.65,6,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Arizona Wildcats,4.48,6,2026-11-29 02:00:00+00:00,2026-12-08
+cfb,North Texas Mean Green,4.2,7,2026-12-06 01:00:00+00:00,2026-12-08
+cfb,UCLA Bruins,3.91,8,2026-12-06 01:00:00+00:00,2026-12-08
+cfb,Duke Blue Devils,3.86,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,UTSA Roadrunners,3.8,7,2026-12-06 01:00:00+00:00,2026-12-08
+cfb,Jacksonville State Gamecocks,3.76,7,2026-12-04 23:00:00+00:00,2026-12-08
+cfb,Oregon State Beavers,3.76,6,2026-11-29 03:00:00+00:00,2026-12-08
+cfb,Penn State Nittany Lions,3.73,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Louisiana Ragin Cajuns,3.72,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Nebraska Cornhuskers,3.7,6,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Oklahoma State Cowboys,3.59,7,2026-11-28 23:15:00+00:00,2026-12-08
+cfb,North Carolina Tar Heels,3.5,7,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Tulsa Golden Hurricane,3.45,6,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Miami (OH) RedHawks,3.35,6,2026-11-25 00:00:00+00:00,2026-12-08
+cfb,Houston Cougars,3.27,6,2026-11-29 02:30:00+00:00,2026-12-08
+cfb,Air Force Falcons,3.2,7,2026-11-27 21:30:00+00:00,2026-12-08
+cfb,Wisconsin Badgers,2.95,7,2026-11-28 00:30:00+00:00,2026-12-08
+cfb,Army Black Knights,2.93,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,UConn Huskies,2.73,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,South Florida Bulls,2.43,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Virginia Cavaliers,2.04,6,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,Virginia Tech Hokies,2.03,6,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,Michigan Wolverines,2.02,7,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Delaware Blue Hens,1.97,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Baylor Bears,1.71,7,2026-11-29 02:30:00+00:00,2026-12-08
+cfb,Fresno State Bulldogs,1.71,6,2026-11-29 03:00:00+00:00,2026-12-08
+cfb,Florida State Seminoles,1.63,6,2026-11-27 20:30:00+00:00,2026-12-08
+cfb,Pittsburgh Panthers,1.39,6,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,Mississippi State Bulldogs,1.22,7,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Clemson Tigers,0.99,7,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,Florida International Panthers,0.95,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Appalachian State Mountaineers,0.81,7,2026-11-27 20:00:00+00:00,2026-12-08
+cfb,Kennesaw State Owls,0.8,7,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,UNLV Rebels,0.5,6,2026-11-29 02:00:00+00:00,2026-12-08
+cfb,Northwestern Wildcats,0.29,7,2026-11-28 17:30:00+00:00,2026-12-08
+cfb,Buffalo Bulls,0.28,7,2026-12-05 17:00:00+00:00,2026-12-08
+cfb,Central Michigan Chippewas,0.13,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Navy Midshipmen,0.1,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,South Alabama Jaguars,0.03,6,2026-11-27 20:00:00+00:00,2026-12-08
+cfb,TCU Horned Frogs,-0.21,7,2026-11-27 01:00:00+00:00,2026-12-08
+cfb,East Carolina Pirates,-0.75,7,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Florida Atlantic Owls,-1.09,7,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Georgia State Panthers,-1.33,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Marshall Thundering Herd,-1.46,6,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Washington Huskies,-1.53,6,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,Utah State Aggies,-2.14,6,2026-11-29 02:30:00+00:00,2026-12-08
+cfb,Arkansas State Red Wolves,-2.17,6,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,NC State Wolfpack,-2.18,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Kansas Jayhawks,-2.22,7,2026-11-28 23:15:00+00:00,2026-12-08
+cfb,UAB Blazers,-2.23,6,2026-11-28 21:00:00+00:00,2026-12-08
+cfb,Eastern Michigan Eagles,-2.27,5,2026-11-25 00:00:00+00:00,2026-12-08
+cfb,Vanderbilt Commodores,-2.28,6,2026-11-29 00:00:00+00:00,2026-12-08
+cfb,Syracuse Orange,-2.39,7,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Western Kentucky Hilltoppers,-2.52,6,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Arkansas Razorbacks,-2.58,6,2026-11-28 17:45:00+00:00,2026-12-08
+cfb,Illinois Fighting Illini,-2.67,6,2026-11-28 17:30:00+00:00,2026-12-08
+cfb,Bowling Green Falcons,-2.71,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Troy Trojans,-2.82,7,2026-11-28 20:00:00+00:00,2026-12-08
+cfb,Middle Tennessee Blue Raiders,-2.82,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Coastal Carolina Chanticleers,-2.91,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Tulane Green Wave,-2.91,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,New Mexico State Aggies,-2.97,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Wyoming Cowboys,-3.02,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Iowa State Cyclones,-3.42,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Nevada Wolf Pack,-3.62,7,2026-11-29 02:00:00+00:00,2026-12-08
+cfb,Temple Owls,-3.76,6,2026-11-27 20:30:00+00:00,2026-12-08
+cfb,Minnesota Golden Gophers,-3.91,6,2026-11-28 00:30:00+00:00,2026-12-08
+cfb,Arizona State Sun Devils,-3.96,7,2026-11-29 02:00:00+00:00,2026-12-08
+cfb,UMass Minutemen,-4.17,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,UCF Knights,-4.17,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Missouri State Bears,-4.25,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Ball State Cardinals,-4.37,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Cincinnati Bearcats,-4.44,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Stanford Cardinal,-4.47,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Hawaii Rainbow Warriors,-4.53,6,2026-11-29 04:00:00+00:00,2026-12-08
+cfb,Rice Owls,-4.6,6,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Washington State Cougars,-4.89,6,2026-11-28 23:30:00+00:00,2026-12-08
+cfb,Old Dominion Monarchs,-4.99,6,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Colorado Buffaloes,-5.15,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,San Diego State Aztecs,-5.19,7,2026-12-05 01:00:00+00:00,2026-12-08
+cfb,Purdue Boilermakers,-5.61,6,2026-11-29 00:00:00+00:00,2026-12-08
+cfb,Boston College Eagles,-5.73,7,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Kansas State Wildcats,-5.91,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,San Jose State Spartans,-6.04,7,2026-11-27 20:30:00+00:00,2026-12-08
+cfb,Kent State Golden Flashes,-6.25,6,2026-11-25 00:00:00+00:00,2026-12-08
+cfb,West Virginia Mountaineers,-6.66,6,2026-11-28 02:00:00+00:00,2026-12-08
+cfb,Akron Zips,-7.05,6,2026-11-27 17:00:00+00:00,2026-12-08
+cfb,Southern Mississippi Golden Eagles,-7.24,7,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,California Golden Bears,-7.72,6,2026-11-29 00:30:00+00:00,2026-12-08
+cfb,Maryland Terrapins,-7.72,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Georgia Tech Yellow Jackets,-7.82,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Sam Houston State Bearkats,-8.13,7,2026-11-28 19:00:00+00:00,2026-12-08
+cfb,Michigan State Spartans,-8.49,6,2026-11-28 21:15:00+00:00,2026-12-08
+cfb,Colorado State Rams,-10.08,7,2026-11-28 23:00:00+00:00,2026-12-08
+cfb,UL Monroe Warhawks,-10.33,7,2026-11-28 18:00:00+00:00,2026-12-08
+cfb,Northern Illinois Huskies,-12.61,7,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,UTEP Miners,-13.61,6,2026-11-28 20:30:00+00:00,2026-12-08
+cfb,Rutgers Scarlet Knights,-13.63,7,2026-11-28 21:15:00+00:00,2026-12-08
+cfb,Sacramento State Hornets,-14.19,6,2026-11-29 04:00:00+00:00,2026-12-08
+cfb,Charlotte 49ers,-14.28,6,2026-11-28 17:00:00+00:00,2026-12-08
+cfb,Elon Phoenix,-17.33,1,2026-10-17 23:30:00+00:00,2026-12-08
+cfb,Tennessee Tech Golden Eagles,-17.53,1,2026-11-21 18:00:00+00:00,2026-12-08
+cfb,Citadel Bulldogs,-18.19,1,2026-10-17 17:00:00+00:00,2026-12-08
+cfb,Merrimack Warriors,-18.46,1,2026-11-07 20:30:00+00:00,2026-12-08
+cfb,Charleston Southern Buccaneers,-19.16,1,2026-10-17 16:00:00+00:00,2026-12-08
+cfb,Chattanooga Mocs,-20.19,1,2026-11-21 19:00:00+00:00,2026-12-08
+cfb,Wofford Terriers,-22.24,1,2026-11-21 17:00:00+00:00,2026-12-08
+cfb,Samford Bulldogs,-26.4,1,2026-11-21 20:30:00+00:00,2026-12-08
+nfl,Buffalo Bills,6.1,7,2026-12-06 21:25:00+00:00,2026-12-08
+nfl,Jacksonville Jaguars,5.17,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Chicago Bears,4.91,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Kansas City Chiefs,4.82,8,2026-12-04 01:15:00+00:00,2026-12-08
+nfl,Cincinnati Bengals,4.79,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Seattle Seahawks,4.67,6,2026-11-29 21:25:00+00:00,2026-12-08
+nfl,Denver Broncos,4.4,7,2026-12-06 21:05:00+00:00,2026-12-08
+nfl,Houston Texans,4.33,7,2026-12-07 01:20:00+00:00,2026-12-08
+nfl,San Francisco 49ers,4.24,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Detroit Lions,2.83,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Los Angeles Rams,2.7,7,2026-12-04 01:15:00+00:00,2026-12-08
+nfl,Minnesota Vikings,2.26,7,2026-12-06 21:25:00+00:00,2026-12-08
+nfl,Green Bay Packers,1.82,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Pittsburgh Steelers,0.73,7,2026-12-07 01:20:00+00:00,2026-12-08
+nfl,Dallas Cowboys,0.7,7,2026-11-26 21:30:00+00:00,2026-12-08
+nfl,New England Patriots,0.51,7,2026-12-06 21:25:00+00:00,2026-12-08
+nfl,Tampa Bay Buccaneers,0.04,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Baltimore Ravens,-0.62,7,2026-11-29 18:00:00+00:00,2026-12-08
+nfl,Carolina Panthers,-1.17,8,2026-12-06 21:25:00+00:00,2026-12-08
+nfl,Washington Commanders,-1.53,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Atlanta Falcons,-1.67,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,New York Giants,-1.75,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Cleveland Browns,-2.3,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Los Angeles Chargers,-3.09,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,New Orleans Saints,-3.21,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,New York Jets,-3.51,7,2026-11-29 18:00:00+00:00,2026-12-08
+nfl,Las Vegas Raiders,-3.96,7,2026-11-30 01:20:00+00:00,2026-12-08
+nfl,Philadelphia Eagles,-4.48,7,2026-12-06 21:05:00+00:00,2026-12-08
+nfl,Indianapolis Colts,-5.36,7,2026-11-29 18:00:00+00:00,2026-12-08
+nfl,Tennessee Titans,-6.5,7,2026-12-06 18:00:00+00:00,2026-12-08
+nfl,Arizona Cardinals,-7.39,8,2026-12-06 21:05:00+00:00,2026-12-08
+nfl,Miami Dolphins,-8.46,7,2026-12-06 21:05:00+00:00,2026-12-08
