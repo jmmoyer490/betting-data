@@ -1,5 +1,5 @@
 sport,team,rating,games,last_game,as_of
-cfb,Notre Dame Fighting Irish,20.92,5,2026-11-28 17:00:00+00:00,2026-12-15
+cfb,Notre Dame Fighting Irish,20.91,5,2026-11-28 17:00:00+00:00,2026-12-15
 cfb,Georgia Bulldogs,18.17,6,2026-12-05 21:00:00+00:00,2026-12-15
 cfb,Alabama Crimson Tide,14.85,5,2026-11-29 00:30:00+00:00,2026-12-15
 cfb,Miami Hurricanes,14.57,7,2026-12-05 17:00:00+00:00,2026-12-15
@@ -57,7 +57,7 @@ cfb,North Carolina Tar Heels,2.29,6,2026-11-28 17:00:00+00:00,2026-12-15
 cfb,Army Black Knights,2.2,6,2026-12-12 20:00:00+00:00,2026-12-15
 cfb,Delaware Blue Hens,1.98,6,2026-11-28 20:30:00+00:00,2026-12-15
 cfb,Baylor Bears,1.45,6,2026-11-29 02:30:00+00:00,2026-12-15
-cfb,Texas A&M Aggies,1.39,5,2026-11-28 00:30:00+00:00,2026-12-15
+cfb,Texas A&M Aggies,1.38,5,2026-11-28 00:30:00+00:00,2026-12-15
 cfb,Michigan Wolverines,1.31,6,2026-11-28 17:00:00+00:00,2026-12-15
 cfb,Fresno State Bulldogs,1.06,5,2026-11-29 03:00:00+00:00,2026-12-15
 cfb,South Florida Bulls,1.04,5,2026-11-28 20:30:00+00:00,2026-12-15
@@ -116,12 +116,12 @@ cfb,Temple Owls,-4.62,5,2026-11-27 20:30:00+00:00,2026-12-15
 cfb,Kent State Golden Flashes,-4.7,5,2026-11-25 00:00:00+00:00,2026-12-15
 cfb,Colorado Buffaloes,-4.81,6,2026-11-28 19:00:00+00:00,2026-12-15
 cfb,Old Dominion Monarchs,-5.11,5,2026-11-28 18:00:00+00:00,2026-12-15
-cfb,Rice Owls,-5.18,5,2026-11-28 19:00:00+00:00,2026-12-15
+cfb,Rice Owls,-5.17,5,2026-11-28 19:00:00+00:00,2026-12-15
 cfb,Purdue Boilermakers,-5.83,5,2026-11-29 00:00:00+00:00,2026-12-15
 cfb,Kansas State Wildcats,-6.14,6,2026-11-28 19:00:00+00:00,2026-12-15
 cfb,San Jose State Spartans,-6.21,6,2026-11-27 20:30:00+00:00,2026-12-15
 cfb,Southern Mississippi Golden Eagles,-6.68,6,2026-11-28 18:00:00+00:00,2026-12-15
-cfb,Boston College Eagles,-6.7,6,2026-11-28 17:00:00+00:00,2026-12-15
+cfb,Boston College Eagles,-6.71,6,2026-11-28 17:00:00+00:00,2026-12-15
 cfb,Akron Zips,-6.74,5,2026-11-27 17:00:00+00:00,2026-12-15
 cfb,West Virginia Mountaineers,-6.82,5,2026-11-28 02:00:00+00:00,2026-12-15
 cfb,Maryland Terrapins,-7.35,5,2026-11-28 20:30:00+00:00,2026-12-15
@@ -138,9 +138,9 @@ cfb,Sacramento State Hornets,-13.32,5,2026-11-29 04:00:00+00:00,2026-12-15
 cfb,Charlotte 49ers,-13.57,5,2026-11-28 17:00:00+00:00,2026-12-15
 cfb,Rutgers Scarlet Knights,-13.69,6,2026-11-28 21:15:00+00:00,2026-12-15
 cfb,Tennessee Tech Golden Eagles,-16.97,1,2026-11-21 18:00:00+00:00,2026-12-15
-cfb,Merrimack Warriors,-17.63,1,2026-11-07 20:30:00+00:00,2026-12-15
-cfb,Chattanooga Mocs,-20.07,1,2026-11-21 19:00:00+00:00,2026-12-15
-cfb,Wofford Terriers,-21.49,1,2026-11-21 17:00:00+00:00,2026-12-15
+cfb,Merrimack Warriors,-17.62,1,2026-11-07 20:30:00+00:00,2026-12-15
+cfb,Chattanooga Mocs,-20.06,1,2026-11-21 19:00:00+00:00,2026-12-15
+cfb,Wofford Terriers,-21.48,1,2026-11-21 17:00:00+00:00,2026-12-15
 cfb,Samford Bulldogs,-25.2,1,2026-11-21 20:30:00+00:00,2026-12-15
 nfl,Buffalo Bills,6.12,7,2026-12-14 01:20:00+00:00,2026-12-15
 nfl,Chicago Bears,5.91,7,2026-12-13 18:00:00+00:00,2026-12-15
